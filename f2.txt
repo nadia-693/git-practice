@@ -1,2 +1,4 @@
 hello from feature branch 
 testing task 10 
+first change for squash 
+secound change for squash 
